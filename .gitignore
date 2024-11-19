@@ -1,0 +1,7 @@
+build*
+*.swp
+.vs*
+StringVersion.h
+.cache
+compile_commands.json
+CMakeUserPresets.json
